@@ -1,0 +1,58 @@
+{
+  "nav": {
+    "streamers": "الستريمرز",
+    "leaderboard": "لوحة المتصدرين",
+    "dashboard": "لوحة التحكم",
+    "profile": "الملف الشخصي",
+    "streamerHub": "مركز الستريمر",
+    "upgradeTier": "ترقية الباقة",
+    "adminPanel": "لوحة الإدارة",
+    "logout": "تسجيل الخروج",
+    "signIn": "تسجيل الدخول",
+    "searchPlaceholder": "ابحث عن ستريمر…"
+  },
+  "admin": {
+    "brand": "المشرف العام",
+    "dashboard": "لوحة المعلومات",
+    "streamers": "الستريمرز",
+    "donors": "المتبرعون",
+    "flagged": "المعاملات المعلّقة",
+    "verifications": "التحقق",
+    "support": "الدعم",
+    "ledger": "الدفتر المالي",
+    "payouts": "المدفوعات",
+    "paymentAccounts": "حسابات الدفع",
+    "settings": "الإعدادات"
+  },
+  "tip": {
+    "sendTip": "أرسل بقشيشًا",
+    "signInToTip": "سجّل الدخول للإرسال",
+    "amount": "المبلغ (50–100,000 ج.م)",
+    "gateway": "طريقة الدفع",
+    "message": "رسالة",
+    "coverFee": "تحمّل عمولة المنصة ليحصل الستريمر على 100% من بقشيشك",
+    "totalToPay": "الإجمالي للدفع",
+    "anonymous": "إرسال مجهول",
+    "confirm": "تأكيد",
+    "cancel": "إلغاء",
+    "tipAmount": "مبلغ البقشيش",
+    "platformFee": "عمولة المنصة",
+    "coveredByYou": "تتحملها أنت",
+    "fromStreamer": "من الستريمر",
+    "streamerReceives": "يستلم الستريمر",
+    "enterAmount": "أدخل مبلغًا لعرض التفاصيل.",
+    "instapay": "إنستا باي",
+    "vodafoneCash": "فودافون كاش",
+    "meeza": "ميزة"
+  },
+  "welcome": {
+    "welcome_title": "مرحبًا بك في Tipper",
+    "welcome_message": "انضم إلى مستقبل البث المباشر — ادعم المبدعين، اذهب للبث المباشر، وامتلك اللحظة.",
+    "welcome_back": "مرحبًا بعودتك، {name}!"
+  },
+  "lang": {
+    "ar": "ع",
+    "en": "EN",
+    "switchTo": "اللغة"
+  }
+}

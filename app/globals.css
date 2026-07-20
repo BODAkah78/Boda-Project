@@ -1,0 +1,70 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --neon: #a855f7;
+  --neon-dim: #7c3aed;
+  --dark-bg: #0a0a0a;
+  --card-bg: #1a1a2e;
+  --border: #2a2a3a;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+html[dir="rtl"] body {
+  font-family: "Segoe UI", Tahoma, "Noto Sans Arabic", var(--font-inter),
+    system-ui, sans-serif;
+}
+
+body {
+  color: #f4f4f5;
+  background-color: var(--dark-bg);
+  background-image:
+    radial-gradient(ellipse 80% 50% at 50% -20%, rgba(168, 85, 247, 0.16), transparent),
+    radial-gradient(ellipse 50% 40% at 100% 100%, rgba(124, 58, 237, 0.1), transparent);
+  min-height: 100%;
+}
+
+/* OBS Browser Source — fully transparent chrome */
+html:has(body.overlay-browser-source),
+body.overlay-browser-source {
+  background: transparent !important;
+  background-image: none !important;
+  min-height: 100%;
+  overflow: hidden;
+}
+
+@layer utilities {
+  .text-neon-glow {
+    text-shadow: 0 0 10px #a855f7, 0 0 40px #a855f780;
+  }
+
+  .glass {
+    background: rgba(26, 26, 46, 0.65);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+  }
+
+  .border-neon-glow {
+    box-shadow: 0 0 0 1px rgba(168, 85, 247, 0.35), 0 0 24px rgba(168, 85, 247, 0.15);
+  }
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0a0a0a;
+}
+::-webkit-scrollbar-thumb {
+  background: #2a2a3a;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #a855f7;
+}

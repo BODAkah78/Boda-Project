@@ -1,0 +1,58 @@
+{
+  "nav": {
+    "streamers": "Streamers",
+    "leaderboard": "Leaderboard",
+    "dashboard": "Dashboard",
+    "profile": "Profile",
+    "streamerHub": "Streamer Hub",
+    "upgradeTier": "Upgrade Tier",
+    "adminPanel": "Admin Panel",
+    "logout": "Logout",
+    "signIn": "Sign In",
+    "searchPlaceholder": "Search streamers…"
+  },
+  "admin": {
+    "brand": "Super Admin",
+    "dashboard": "Dashboard",
+    "streamers": "Streamers",
+    "donors": "Donors",
+    "flagged": "Flagged",
+    "verifications": "Verifications",
+    "support": "Support",
+    "ledger": "Ledger",
+    "payouts": "Payouts",
+    "paymentAccounts": "Payment Accounts",
+    "settings": "Settings"
+  },
+  "tip": {
+    "sendTip": "Send Tip",
+    "signInToTip": "Sign in to Tip",
+    "amount": "Amount (50–100,000 EGP)",
+    "gateway": "Gateway",
+    "message": "Message",
+    "coverFee": "Cover the platform fee so the streamer receives 100% of your tip",
+    "totalToPay": "Total to Pay",
+    "anonymous": "Tip anonymously",
+    "confirm": "Confirm",
+    "cancel": "Cancel",
+    "tipAmount": "Tip amount",
+    "platformFee": "Platform fee",
+    "coveredByYou": "covered by you",
+    "fromStreamer": "from streamer",
+    "streamerReceives": "Streamer receives",
+    "enterAmount": "Enter an amount to see the breakdown.",
+    "instapay": "Instapay",
+    "vodafoneCash": "Vodafone Cash",
+    "meeza": "Meeza"
+  },
+  "welcome": {
+    "welcome_title": "Welcome to Tipper",
+    "welcome_message": "Join the future of streaming — tip creators, go live, and own the night.",
+    "welcome_back": "Welcome back, {name}!"
+  },
+  "lang": {
+    "ar": "AR",
+    "en": "EN",
+    "switchTo": "Language"
+  }
+}
