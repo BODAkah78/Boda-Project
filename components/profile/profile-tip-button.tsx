@@ -143,7 +143,7 @@ export function ProfileTipButton({
         <p className="mt-2 max-w-xs text-xs text-emerald-300">{okMessage}</p>
       ) : null}
       {open ? (
-        <div className="absolute end-0 z-20 mt-3 max-h-[min(85vh,36rem)] w-80 space-y-3 overflow-y-auto rounded-xl border border-neon/30 bg-card-bg p-4 shadow-neon-sm">
+        <div className="absolute right-0 z-20 mt-3 max-h-[min(85vh,36rem)] w-[min(20rem,92vw)] space-y-2.5 overflow-y-auto rounded-xl border border-neon/30 bg-card-bg p-3.5 shadow-neon-sm sm:w-80 sm:p-4">
           <div>
             <label className="block text-xs text-zinc-400">
               {t("tip.amount")}
