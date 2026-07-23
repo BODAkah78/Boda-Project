@@ -143,7 +143,8 @@ export function ProfileTipButton({
         <p className="mt-2 max-w-xs text-xs text-emerald-300">{okMessage}</p>
       ) : null}
       {open ? (
-        <div className="absolute z-20 mt-3 left-1/2 -translate-x-1/2 flex flex-col w-[90vw] sm:w-[24rem] max-h-[80vh] overflow-y-auto rounded-xl border border-gray-800 bg-black p-4 shadow-2xl">
+        <div className="fixed inset-0 m-auto z-[100] h-fit max-h-[90vh] w-[95vw] sm:w-[28rem] flex flex-col overflow-y-auto rounded-2xl border border-purple-500/30 bg-[#09090b] p-6 shadow-[0_0_0_100vw_rgba(0,0,0,0.85)]">
+        <button onClick={() => setOpen(false)} type="button" className="absolute top-4 end-4 text-zinc-400 hover:text-white text-3xl leading-none">&times;</button>
           <div>
             <label className="block text-xs text-zinc-400">
               {t("tip.amount")}
@@ -217,7 +218,7 @@ export function ProfileTipButton({
                 )}
               />
             </span>
-            <span className="leading-snug font-medium whitespace-normal break-words text-start">{t("tip.coverFee")}</span>
+            <span className="leading-snug font-medium whitespace-normal break-words text-start w-full">{t("tip.coverFee")}</span>
           </button>
 
           {liveFees ? (
